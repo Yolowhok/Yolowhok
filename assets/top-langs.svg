@@ -3,22 +3,28 @@
 <rect x="0.5" y="0.5" width="299" height="194" rx="6" fill="none" stroke="#30363d"/>
 <text x="25" y="35" fill="#58A6FF" font-family="Segoe UI, Ubuntu, sans-serif" font-size="16" font-weight="600">Most Used Languages</text>
 <text x="25" y="52" fill="#8b949e" font-family="Segoe UI, Ubuntu, sans-serif" font-size="10">by owned repos (public + private)</text>
-<text x="25" y="78" fill="#c9d1d9" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12">Java</text>
-<rect x="25" y="84" width="250" height="8" rx="4" fill="#21262d"/>
-<rect x="25" y="84" width="250" height="8" rx="4" fill="#b07219"/>
-<text x="25" y="106" fill="#c9d1d9" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12">HTML</text>
-<rect x="25" y="112" width="250" height="8" rx="4" fill="#21262d"/>
-<rect x="25" y="112" width="136" height="8" rx="4" fill="#e34c26"/>
-<text x="25" y="134" fill="#c9d1d9" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12">Python</text>
-<rect x="25" y="140" width="250" height="8" rx="4" fill="#21262d"/>
-<rect x="25" y="140" width="113" height="8" rx="4" fill="#3572A5"/>
-<text x="25" y="162" fill="#c9d1d9" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12">Vue</text>
-<rect x="25" y="168" width="250" height="8" rx="4" fill="#21262d"/>
-<rect x="25" y="168" width="68" height="8" rx="4" fill="#41b883"/>
-<text x="25" y="190" fill="#c9d1d9" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12">JavaScript</text>
-<rect x="25" y="196" width="250" height="8" rx="4" fill="#21262d"/>
-<rect x="25" y="196" width="45" height="8" rx="4" fill="#f1e05a"/>
-<text x="25" y="218" fill="#c9d1d9" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12">CSS</text>
-<rect x="25" y="224" width="250" height="8" rx="4" fill="#21262d"/>
-<rect x="25" y="224" width="45" height="8" rx="4" fill="#563d7c"/>
+<text x="25" y="73" fill="#c9d1d9" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12">Java</text>
+<rect x="106" y="65" width="144" height="8" rx="4" fill="#21262d"/>
+<rect x="106" y="65" width="144" height="8" rx="4" fill="#b07219"/>
+<text x="275" y="73" fill="#c9d1d9" text-anchor="end" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12">11</text>
+<text x="25" y="94" fill="#c9d1d9" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12">HTML</text>
+<rect x="106" y="86" width="144" height="8" rx="4" fill="#21262d"/>
+<rect x="106" y="86" width="79" height="8" rx="4" fill="#e34c26"/>
+<text x="275" y="94" fill="#c9d1d9" text-anchor="end" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12">6</text>
+<text x="25" y="115" fill="#c9d1d9" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12">Python</text>
+<rect x="106" y="107" width="144" height="8" rx="4" fill="#21262d"/>
+<rect x="106" y="107" width="79" height="8" rx="4" fill="#3572A5"/>
+<text x="275" y="115" fill="#c9d1d9" text-anchor="end" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12">6</text>
+<text x="25" y="136" fill="#c9d1d9" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12">JavaScript</text>
+<rect x="106" y="128" width="144" height="8" rx="4" fill="#21262d"/>
+<rect x="106" y="128" width="52" height="8" rx="4" fill="#f1e05a"/>
+<text x="275" y="136" fill="#c9d1d9" text-anchor="end" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12">4</text>
+<text x="25" y="157" fill="#c9d1d9" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12">Vue</text>
+<rect x="106" y="149" width="144" height="8" rx="4" fill="#21262d"/>
+<rect x="106" y="149" width="39" height="8" rx="4" fill="#41b883"/>
+<text x="275" y="157" fill="#c9d1d9" text-anchor="end" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12">3</text>
+<text x="25" y="178" fill="#c9d1d9" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12">CSS</text>
+<rect x="106" y="170" width="144" height="8" rx="4" fill="#21262d"/>
+<rect x="106" y="170" width="26" height="8" rx="4" fill="#663399"/>
+<text x="275" y="178" fill="#c9d1d9" text-anchor="end" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12">2</text>
 </svg>
