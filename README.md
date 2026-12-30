@@ -63,7 +63,7 @@ Unit, integration, e2e, table-driven tests, моки через интерфей
 
 <p>
   <img height="165" src="./assets/github-stats.svg" alt="GitHub stats" />
-  <img height="165" src="./assets/most-used-languages.svg" alt="Top languages" />
+  <img height="165" src="./assets/languages-by-bytes.svg" alt="Top languages" />
 </p>
 
 <p>
